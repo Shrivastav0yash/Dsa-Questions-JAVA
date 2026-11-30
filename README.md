@@ -275,6 +275,7 @@ Maintained by YASH SHRIVASTAV
 | [1441-build-an-array-with-stack-operations](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1539-kth-missing-positive-number](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1539-kth-missing-positive-number) |
+| [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
@@ -328,6 +329,7 @@ Maintained by YASH SHRIVASTAV
 | [1288-remove-covered-intervals](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1288-remove-covered-intervals) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
+| [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/2141-maximum-running-time-of-n-computers) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/2251-number-of-flowers-in-full-bloom) |
@@ -477,6 +479,7 @@ Maintained by YASH SHRIVASTAV
 | [1004-max-consecutive-ones-iii](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1004-max-consecutive-ones-iii) |
 | [1095-find-in-mountain-array](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1095-find-in-mountain-array) |
 | [1539-kth-missing-positive-number](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1539-kth-missing-positive-number) |
+| [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1802-maximum-value-at-a-given-index-in-a-bounded-array](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1802-maximum-value-at-a-given-index-in-a-bounded-array) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/2141-maximum-running-time-of-n-computers) |
