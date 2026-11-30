@@ -22,11 +22,17 @@ class Solution {
     public int specialArray(int[] nums) {
         Arrays.sort(nums);
         int n = nums.length;
+        int lower = 0;
+        int upper = n;
 
-        for(int x = 0; x<= n; x++){
-            int index = lowerBoundBinarySearch(nums, x);
+        while(lower <= upper){
+            
+            int middle = lower + (upper-lower)/2;
+            int index = lowerBoundBinarySearch(nums, middle);
             int count = n - index;
-            if(count == x) return x;
+            if(count == middle) return middle;
+            else if(count > middle) lower = middle + 1;
+            else upper = middle - 1;
         }
 
         return -1;
