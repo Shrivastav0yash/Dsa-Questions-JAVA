@@ -641,4 +641,8 @@ Maintained by YASH SHRIVASTAV
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1095-find-in-mountain-array](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1095-find-in-mountain-array) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 <!---LeetCode Topics End-->
