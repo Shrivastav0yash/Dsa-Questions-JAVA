@@ -123,6 +123,7 @@ Maintained by YASH SHRIVASTAV
 | [0334-increasing-triplet-subsequence](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0605-can-place-flowers) |
 | [0781-rabbits-in-forest](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0781-rabbits-in-forest) |
+| [0826-most-profit-assigning-work](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0826-most-profit-assigning-work) |
 | [0846-hand-of-straights](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0846-hand-of-straights) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
@@ -199,6 +200,7 @@ Maintained by YASH SHRIVASTAV
 | [0234-palindrome-linked-list](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0345-reverse-vowels-of-a-string) |
+| [0826-most-profit-assigning-work](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0826-most-profit-assigning-work) |
 | [0876-middle-of-the-linked-list](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1768-merge-strings-alternately) |
@@ -252,6 +254,7 @@ Maintained by YASH SHRIVASTAV
 | [0739-daily-temperatures](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0739-daily-temperatures) |
 | [0781-rabbits-in-forest](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0781-rabbits-in-forest) |
 | [0819-most-common-word](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0819-most-common-word) |
+| [0826-most-profit-assigning-work](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0826-most-profit-assigning-work) |
 | [0846-hand-of-straights](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0846-hand-of-straights) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0875-koko-eating-bananas) |
@@ -321,6 +324,7 @@ Maintained by YASH SHRIVASTAV
 | [0268-missing-number](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0692-top-k-frequent-words) |
+| [0826-most-profit-assigning-work](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0826-most-profit-assigning-work) |
 | [0846-hand-of-straights](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0846-hand-of-straights) |
 | [0869-reordered-power-of-2](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0869-reordered-power-of-2) |
 | [0912-sort-an-array](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0912-sort-an-array) |
@@ -474,6 +478,7 @@ Maintained by YASH SHRIVASTAV
 | [0374-guess-number-higher-or-lower](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0374-guess-number-higher-or-lower) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0704-binary-search) |
+| [0826-most-profit-assigning-work](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0826-most-profit-assigning-work) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/1004-max-consecutive-ones-iii) |
