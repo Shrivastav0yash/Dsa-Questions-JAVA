@@ -163,6 +163,7 @@ Maintained by YASH SHRIVASTAV
 | [0232-implement-queue-using-stacks](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0445-add-two-numbers-ii) |
+| [0456-132-pattern](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0456-132-pattern) |
 | [0739-daily-temperatures](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0907-sum-of-subarray-minimums) |
@@ -244,6 +245,7 @@ Maintained by YASH SHRIVASTAV
 | [0268-missing-number](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0334-increasing-triplet-subsequence) |
+| [0456-132-pattern](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0456-132-pattern) |
 | [0485-max-consecutive-ones](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0560-subarray-sum-equals-k) |
@@ -476,6 +478,7 @@ Maintained by YASH SHRIVASTAV
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0268-missing-number) |
 | [0374-guess-number-higher-or-lower](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0374-guess-number-higher-or-lower) |
+| [0456-132-pattern](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0456-132-pattern) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0704-binary-search) |
 | [0826-most-profit-assigning-work](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0826-most-profit-assigning-work) |
@@ -537,6 +540,7 @@ Maintained by YASH SHRIVASTAV
 ## Monotonic Stack
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0456-132-pattern) |
 | [0739-daily-temperatures](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0907-sum-of-subarray-minimums) |
@@ -551,6 +555,7 @@ Maintained by YASH SHRIVASTAV
 ## Ordered Set
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/0456-132-pattern) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2336-smallest-number-in-infinite-set](https://github.com/Shrivastav0yash/Dsa-Questions-JAVA/tree/master/2336-smallest-number-in-infinite-set) |
 ## Linked List
